@@ -1,20 +1,20 @@
 {
-  "name": "dy_cli",
-  "package": "dy-cli",
-  "version": "1.0.0",
-  "title": "مكتبة dy_cli — مكتبة dy_cli للغة APL للغة APL",
-  "description": "مكتبة dy_cli للغة APL. كلمات عربية للغة APL تلف حزمة dy_cli.",
-  "entry": "dy_cli_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "dy-cli"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "dy_cli"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-dy_cli"
+ "name": "dy_cli",
+ "package": "dy-cli",
+ "version": "1.0.0",
+ "title": "مكتبة dy_cli للغة APL",
+ "description": "مكتبة dy_cli للغة APL. كلمات عربية للغة APL تلف حزمة dy_cli.",
+ "entry": "dy_cli_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "dy-cli"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "dy_cli"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-dy_cli"
 }
